@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T22:29:14.680Z",
+  "updatedAt": "2026-11-30T23:57:21.389Z",
   "statuses": {
     "meetings": "on_track",
     "states": "met",
@@ -9,7 +9,7 @@
     "joinlink": "on_track",
     "impressions": "at_risk",
     "clicks": "at_risk",
-    "position": "on_track",
+    "position": "met",
     "chat_queries": "na",
     "chat_hit": "na"
   }
